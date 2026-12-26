@@ -1,0 +1,11 @@
+# all
+node_modules/
+package-lock.json
+
+# client
+public/
+eslint.config.js
+index.html
+vite.config.js
+
+# server
